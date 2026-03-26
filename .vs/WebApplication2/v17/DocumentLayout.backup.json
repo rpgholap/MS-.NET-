@@ -1,0 +1,301 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\services\\iemailotp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\services\\iemailotp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Ration_Portal/True/SqlTable/dbo.Users.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\services\\emailotp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\services\\emailotp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\controllers\\shopkeepercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\shopkeepercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Ration_Portal/True/SqlTable/dbo.otps.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\dto\\verifyotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\dto\\verifyotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\dto\\generateotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\dto\\generateotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Ration_Portal/True/SqlTable/dbo.RationCards.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\models\\otp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\otp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\models\\rationshopstock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\rationshopstock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\models\\rationshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\rationshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\enum\\distributionstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\enum\\distributionstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\enum\\allocationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\enum\\allocationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\models\\stokeallocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\stokeallocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|d:\\cdac_majorproject\\ration_portal\\webapplication2\\webapplication2\\models\\rationcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFD3341-293E-40AA-AFFF-8669EC431397}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\rationcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.Users.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Ration_Portal/True/SqlTable/dbo.Users.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Ration_Portal/True/SqlTable/dbo.Users.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-01T06:44:31.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GenerateOtpDto.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\DTO\\GenerateOtpDto.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\DTO\\GenerateOtpDto.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\DTO\\GenerateOtpDto.cs",
+              "RelativeToolTip": "WebApplication2\\DTO\\GenerateOtpDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T10:34:44.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VerifyOtpdto.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\DTO\\VerifyOtpdto.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\DTO\\VerifyOtpdto.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\DTO\\VerifyOtpdto.cs",
+              "RelativeToolTip": "WebApplication2\\DTO\\VerifyOtpdto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T10:30:53.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "dbo.otps.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Ration_Portal/True/SqlTable/dbo.otps.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Ration_Portal/True/SqlTable/dbo.otps.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-28T10:09:14.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "dbo.RationCards.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Ration_Portal/True/SqlTable/dbo.RationCards.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Ration_Portal/True/SqlTable/dbo.RationCards.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-28T10:07:59.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IEmailOtp.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Services\\IEmailOtp.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Services\\IEmailOtp.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Services\\IEmailOtp.cs",
+              "RelativeToolTip": "WebApplication2\\Services\\IEmailOtp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T19:26:15.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Emailotp.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Services\\Emailotp.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Services\\Emailotp.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Services\\Emailotp.cs",
+              "RelativeToolTip": "WebApplication2\\Services\\Emailotp.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAywEgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T19:07:48.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DistributionStatus.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Enum\\DistributionStatus.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Enum\\DistributionStatus.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Enum\\DistributionStatus.cs",
+              "RelativeToolTip": "WebApplication2\\Enum\\DistributionStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T05:56:30.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AllocationStatus.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Enum\\AllocationStatus.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Enum\\AllocationStatus.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Enum\\AllocationStatus.cs",
+              "RelativeToolTip": "WebApplication2\\Enum\\AllocationStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T05:38:46.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAiwEcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T03:42:43.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ShopkeeperController.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Controllers\\ShopkeeperController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\ShopkeeperController.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Controllers\\ShopkeeperController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\ShopkeeperController.cs",
+              "ViewState": "AgIAACICAAAAAAAAAAAqwM4BAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T09:07:26.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "otp.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Models\\otp.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\otp.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Models\\otp.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\otp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T19:18:48.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RationShopStock.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Models\\RationShopStock.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\RationShopStock.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Models\\RationShopStock.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\RationShopStock.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwBgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T19:31:12.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RationShop.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Models\\RationShop.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\RationShop.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Models\\RationShop.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\RationShop.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAxwBsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T19:11:49.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StokeAllocation.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Models\\StokeAllocation.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\StokeAllocation.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Models\\StokeAllocation.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\StokeAllocation.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAiwCMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T19:10:58.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RationCard.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Models\\RationCard.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\RationCard.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Models\\RationCard.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\RationCard.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAIwCkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T19:00:56.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\User.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Models\\User.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\User.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAywB8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:41:34.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Program.cs",
+              "ToolTip": "D:\\CDAC_MajorProject\\Ration_Portal\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeToolTip": "WebApplication2\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:06:24.511Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
